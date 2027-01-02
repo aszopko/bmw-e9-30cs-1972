@@ -129,6 +129,13 @@ img { display: block; max-width: 100%; }
 .story-quote p { margin: 14px 0 17px; font: italic 19px/1.55 var(--serif); }
 .quote-attribution { color: #c5a37e; font-size: 8px; font-weight: 700; letter-spacing: .15em; }
 
+.documents-section { padding-top: 78px; padding-bottom: 84px; background: var(--cream); }
+.documents-section .section-heading { margin-bottom: 28px; }
+.document-list { display: grid; gap: 11px; max-width: 860px; margin: 0 0 22px; padding: 0; list-style: none; }
+.document-list li { position: relative; padding: 13px 18px 13px 38px; background: var(--paper); color: #4f584f; font-size: 11px; line-height: 1.7; }
+.document-list li::before { position: absolute; top: 1.15em; left: 18px; width: 6px; height: 6px; border-radius: 50%; background: var(--tan); content: ""; }
+.document-note { max-width: 1000px; margin: 0; padding: 21px 24px; border-left: 3px solid var(--tan); background: #eeece5; color: #62685f; font-size: 11px; line-height: 1.9; }
+
 .gallery-section { padding-top: 91px; padding-bottom: 104px; }
 .gallery-intro { max-width: 610px; margin: -16px 0 25px; color: #747970; font-size: 11px; }
 .gallery-filter-wrap { position: sticky; top: 0; z-index: 3; margin: 0 calc(var(--page-gutter) * -1) 24px; padding: 0 var(--page-gutter); background: rgba(247,245,240,.96); border-bottom: 1px solid #e3e1d9; backdrop-filter: blur(10px); }
@@ -289,6 +296,12 @@ a.contact-link:hover { color: #d3b18b; }
   .card-foot { right: 24px; left: 24px; bottom: 22px; }
   .story-quote { min-height: 155px; padding: 27px 26px 12px 35px; }
   .story-quote p { font-size: 17px; }
+  .documents-section { padding-top: 58px; padding-bottom: 62px; }
+  .documents-section .section-heading { margin-bottom: 20px; }
+  .document-list { gap: 8px; margin-bottom: 16px; }
+  .document-list li { padding: 12px 14px 12px 33px; font-size: 10px; }
+  .document-list li::before { left: 14px; }
+  .document-note { padding: 17px 18px; font-size: 10px; }
   .gallery-section { padding-top: 63px; padding-bottom: 70px; }
   .gallery-intro { margin-top: -8px; font-size: 10px; }
   .gallery-filter-wrap { margin-bottom: 15px; }
