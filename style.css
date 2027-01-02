@@ -135,6 +135,8 @@ img { display: block; max-width: 100%; }
 .document-list li { position: relative; padding: 13px 18px 13px 38px; background: var(--paper); color: #4f584f; font-size: 11px; line-height: 1.7; }
 .document-list li::before { position: absolute; top: 1.15em; left: 18px; width: 6px; height: 6px; border-radius: 50%; background: var(--tan); content: ""; }
 .document-note { max-width: 1000px; margin: 0; padding: 21px 24px; border-left: 3px solid var(--tan); background: #eeece5; color: #62685f; font-size: 11px; line-height: 1.9; }
+.button-document { margin-top: 22px; background: var(--green); color: var(--cream); }
+.button-document:hover { background: var(--tan); }
 
 .gallery-section { padding-top: 91px; padding-bottom: 104px; }
 .gallery-intro { max-width: 610px; margin: -16px 0 25px; color: #747970; font-size: 11px; }

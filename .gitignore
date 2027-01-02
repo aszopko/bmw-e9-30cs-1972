@@ -1,3 +1,5 @@
 raw_images/
 __pycache__/
 .venv/
+build_docs_pdf.py
+requirements.txt
